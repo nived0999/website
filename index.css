@@ -67,6 +67,7 @@
         align-items: center;
         background: linear-gradient(150deg,rgb(227, 222, 145),rgb(182, 94, 163,0.8) );
         justify-content: center;
+        gap:30px;
         .bl{
             display: flex;
             gap: 20px;
@@ -130,4 +131,5 @@
     display: flex;
     align-items: center;
     justify-content: start;
+
 }
